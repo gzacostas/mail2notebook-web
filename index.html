@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mail2notebook</title>
+<meta name="description" content="Herramienta personal que copia correos de Gmail seleccionados a Gemini Notebook.">
+<style>
+:root { color-scheme: light dark; }
+body { font: 1.05rem/1.6 system-ui, sans-serif; max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem; overflow-wrap: break-word; }
+h1 { line-height: 1.2; }
+h2 { margin-top: 2rem; font-size: 1.25rem; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #8886; }
+</style>
+</head>
+<body>
+<main>
+<h1>mail2notebook</h1>
+<p>mail2notebook es una herramienta personal que copia determinados correos de Gmail a cuadernos de Gemini Notebook, para poder consultarlos allí.</p>
+
+<h2>Qué hace</h2>
+<ul>
+<li>Busca en Gmail los correos que cumplen unas reglas fijas de remitente y asunto.</li>
+<li>Extrae su texto y lo añade como fuente al cuaderno correspondiente.</li>
+<li>Pone una etiqueta a los correos copiados para no repetirlos.</li>
+</ul>
+
+<h2>Qué permisos usa</h2>
+<ul>
+<li><strong>Gmail</strong> (<code>gmail.modify</code>): para buscar y leer esos correos y etiquetarlos.</li>
+<li><strong>Gemini Notebook</strong> (<code>notebook</code>): para encontrar el cuaderno de destino y añadir el texto.</li>
+</ul>
+<p>La aplicación no envía ni elimina correos.</p>
+
+<h2>Quién puede usarla</h2>
+<p>La utiliza su autor con sus propias cuentas. No se ofrece como servicio al público.</p>
+</main>
+<footer><a href="privacidad.html">Política de privacidad</a> · <a href="https://github.com/gzacostas/mail2notebook-web/issues">Contacto</a></footer>
+</body>
+</html>
